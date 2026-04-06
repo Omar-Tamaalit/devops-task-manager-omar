@@ -3,10 +3,9 @@ const app = express();
 app.use(express.json());
 
 let tasks = [
-  { id: 1, title: "Initial task", completed: true },
-  { id: 2, title: "Install Git and Node.js", "completed": true },
-  { id: 2, title: "Learn DevOps basics", completed: false }
-  
+  { id: 1, title: "Complete Lab 1", completed: false },
+  { id: 2, title: "Learn Git branching", completed: false },
+  { id: 3, title: "Push to GitHub", completed: false }
 ];
 
 app.get('/', (req, res) => {
